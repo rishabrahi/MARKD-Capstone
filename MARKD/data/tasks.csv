@@ -1,0 +1,6 @@
+id,title,description,category,priority,due_date,status,created_at,completed_at
+1,Complete Python assignment,Finish functions and file handling lab,Academic,High,2026-12-05,Completed,2026-12-01T09:00:00,2026-12-03T18:00:00
+2,Prepare for Maths test,Revise probability and matrices,Academic,High,2026-12-06,Pending,2026-12-01T09:10:00,
+3,Complete ML project,Prepare data analysis and report,Project,Medium,2026-12-08,In Progress,2026-12-01T10:00:00,
+4,Read a book,Read for thirty minutes,Personal,Low,2026-12-10,Pending,2026-12-02T08:00:00,
+5,Revise SQL,Practice joins and group by,Academic,Medium,2026-12-07,Completed,2026-12-02T11:00:00,2026-12-03T20:00:00
