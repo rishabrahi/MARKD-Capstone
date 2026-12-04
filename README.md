@@ -187,7 +187,7 @@ The test suite covers:
 
 # MARKD.
 
-**mark what counts**
+**mark whats count**
 
 <sub>Built with Python, Pandas & Matplotlib.</sub>
 
